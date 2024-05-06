@@ -1,7 +1,1 @@
-Welcome to the jajas-gates wiki!
-
-# List of gates:
-### Milky Way
-- Nether Gate
-- Oak Gate
-- Stone Gate
+# You can check the list of gates [**here**](https://jajasteele.github.io/jajas-gates/)
